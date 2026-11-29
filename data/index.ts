@@ -148,7 +148,7 @@ export const experience = [
     badge: "1st Place",
     des: "Where everything began. A team, a deadline and a working build that took first place in the tertiary section - and the first time I felt how much I love software development, software security and API security.",
     img: "/experience/botho-university-hackathon.jpg",
-    imgPosition: "object-[38%_50%]",
+    imgPosition: "object-[78%_50%]",
   },
   {
     id: 2,
