@@ -17,14 +17,16 @@ const Experience = () => {
             key={item.id}
             className="group relative flex flex-col md:flex-row rounded-3xl border border-white/[0.1] bg-black-200 overflow-hidden transition-colors duration-300 hover:border-emerald-400/50"
           >
-            <div className="relative h-56 sm:h-64 md:h-auto md:w-2/5 w-full shrink-0 overflow-hidden bg-black-200">
-              <img
-                src={item.img}
-                alt={`${item.title} - ${item.place}`}
-                className={`h-full w-full object-cover ${
-                  item.imgPosition ?? "object-center"
-                } transition-transform duration-500 group-hover:scale-105`}
-              />
+            <div className="relative h-56 sm:h-64 md:h-auto md:w-2/5 w-full shrink-0 p-3">
+              <div className="h-full w-full overflow-hidden rounded-2xl bg-black-200">
+                <img
+                  src={item.img}
+                  alt={`${item.title} - ${item.place}`}
+                  className={`h-full w-full object-cover ${
+                    item.imgPosition ?? "object-center"
+                  } transition-transform duration-500 group-hover:scale-105`}
+                />
+              </div>
             </div>
 
             <div className="flex flex-1 flex-col p-6 md:p-8 md:justify-center">
