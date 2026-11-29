@@ -15,17 +15,17 @@ const Experience = () => {
         {experience.map((item) => (
           <div
             key={item.id}
-            className="group relative flex flex-col rounded-3xl border border-white/[0.1] bg-black-200 overflow-hidden transition-colors duration-300 hover:border-emerald-400/50"
+            className="group relative flex flex-col md:flex-row rounded-3xl border border-white/[0.1] bg-black-200 overflow-hidden transition-colors duration-300 hover:border-emerald-400/50"
           >
-            <div className="relative h-60 sm:h-72 w-full overflow-hidden bg-black-200">
+            <div className="relative h-56 sm:h-64 md:h-auto md:w-2/5 w-full shrink-0 overflow-hidden bg-black-200">
               <img
                 src={item.img}
                 alt={`${item.title} - ${item.place}`}
-                className="h-full w-full object-contain transition-transform duration-500 group-hover:scale-105"
+                className="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
               />
             </div>
 
-            <div className="flex flex-col p-6">
+            <div className="flex flex-1 flex-col p-6 md:p-8 md:justify-center">
               <h2 className="font-bold lg:text-2xl md:text-xl text-base">
                 {item.title}
               </h2>
