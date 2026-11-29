@@ -9,6 +9,7 @@ import Clients from "@/components/Clients";
 import Approach from "@/components/Approach";
 import Experience from "@/components/Experience";
 import RecentProjects from "@/components/RecentProjects";
+import CalFloatingButton from "@/components/CalFloatingButton";
 import { FloatingNav } from "@/components/ui/FloatingNavbar";
 
 const Home = () => {
@@ -23,6 +24,7 @@ const Home = () => {
         <Experience />
         <Approach />
         <Footer />
+        <CalFloatingButton />
       </div>
     </main>
   );
