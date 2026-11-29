@@ -165,6 +165,7 @@ export const experience = [
     badge: "7 Feb 2025",
     des: "We shipped a fully functional web application for farmers: a marketplace to sell produce, peer to peer farmer trade and engagement, AI disease and pest analysis for crops and livestock, and animal onboarding and tracking.",
     img: "/experience/btc-bocra-agriculture-hackathon.jpg",
+    imgPosition: "object-[50%_0%] md:object-center",
   },
   {
     id: 4,
@@ -173,6 +174,7 @@ export const experience = [
     badge: "2nd Place",
     des: "Second place with a mental health chatbot - taken from idea to a working demo with a team, under real hackathon pressure.",
     img: "/experience/drones-for-africa-hackathon.jpg",
+    imgPosition: "object-[50%_0%] md:object-center",
   },
   {
     id: 5,
@@ -189,6 +191,7 @@ export const experience = [
     badge: "Internship",
     des: "A DevSecOps internship where I put test driven development, CI/CD pipelines and clean code into daily practice - and learned how security fits into the way software is actually shipped.",
     img: "/experience/africa-code-academy-internship.jpg",
+    imgPosition: "object-[50%_0%] md:object-center",
   },
   {
     id: 7,
