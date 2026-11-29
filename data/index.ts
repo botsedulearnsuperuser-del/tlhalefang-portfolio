@@ -1,6 +1,6 @@
 export const navItems = [
   { name: "About", link: "#about" },
-  { name: "Gallery", link: "#projects" },
+  { name: "Gallery", link: "/gallery" },
   { name: "Testimonials", link: "#testimonials" },
   { name: "Contact", link: "#contact" },
   { name: "Download CV", link: "/Tlhalefang_Ntshilane_CV.pdf", btn: true },
