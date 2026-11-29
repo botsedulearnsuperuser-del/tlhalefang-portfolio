@@ -111,6 +111,36 @@ export const projects = [
   },
 ];
 
+export const certificates = [
+  {
+    id: 1,
+    title: "SQL Injection Attacks",
+    issuer: "EC-Council",
+    date: "26 Apr 2024",
+    credentialId: "319863",
+    des: "A practical look at SQL injection flaws: how they are found, exploited and fixed in web applications.",
+    img: "/certificates/sql-injection-attacks.jpg",
+  },
+  {
+    id: 2,
+    title: "Introduction to Dark Web, Anonymity and Cryptocurrency",
+    issuer: "EC-Council",
+    date: "26 Apr 2024",
+    credentialId: "319867",
+    des: "How anonymity networks and cryptocurrency work online, and what that means for investigations and risk.",
+    img: "/certificates/dark-web-anonymity-cryptocurrency.jpg",
+  },
+  {
+    id: 3,
+    title: "Cybersecurity for Businesses - The Fundamental Edition",
+    issuer: "EC-Council",
+    date: "26 Apr 2024",
+    credentialId: "319891",
+    des: "The fundamentals of protecting a business: common threats, security controls and everyday safe practices.",
+    img: "/certificates/cybersecurity-for-businesses.jpg",
+  },
+];
+
 export const testimonials = [
   {
     quote:
