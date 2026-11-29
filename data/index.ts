@@ -105,7 +105,6 @@ export const projects = [
     des: "A responsive web app built with React, Next.js and Node, deployed and maintained end to end.",
     img: "/project-fullstack.png",
     cover: true,
-    imgPosition: "object-bottom",
     iconLists: ["/next.svg", "/tail.svg", "/ts.svg", "/three.svg", "/gsap.svg"],
     link: "https://devgenbotswana.co.bw/projects",
   },
@@ -138,6 +137,65 @@ export const certificates = [
     credentialId: "319891",
     des: "The fundamentals of protecting a business: common threats, security controls and everyday safe practices.",
     img: "/certificates/cybersecurity-for-businesses.jpg",
+  },
+];
+
+export const experience = [
+  {
+    id: 1,
+    title: "My First Hackathon - Botho University",
+    place: "Botho University",
+    badge: "1st Place",
+    des: "Where everything began. A team, a deadline and a working build that took first place in the tertiary section - and the first time I felt how much I love software development, software security and API security.",
+    img: "/experience/botho-university-hackathon.jpg",
+  },
+  {
+    id: 2,
+    title: "Cyber Security Hackathon - ISACA Gaborone Chapter",
+    place: "ISACA Gaborone Chapter",
+    badge: "Trophy",
+    des: "Our team built a cyber threat report centre and an incident response dashboard, plus free educational videos so the public can understand the threats they face. We walked away with the trophy.",
+    img: "/experience/isaca-cybersecurity-hackathon.jpg",
+  },
+  {
+    id: 3,
+    title: "BTC x BOCRA Agriculture Hackathon",
+    place: "BOCRA Auditorium, Gaborone",
+    badge: "7 Feb 2025",
+    des: "We shipped a fully functional web application for farmers: a marketplace to sell produce, peer to peer farmer trade and engagement, AI disease and pest analysis for crops and livestock, and animal onboarding and tracking.",
+    img: "/experience/btc-bocra-agriculture-hackathon.jpg",
+  },
+  {
+    id: 4,
+    title: "Drones for Africa Hackathon",
+    place: "Drones for Africa",
+    badge: "2nd Place",
+    des: "Second place with a mental health chatbot - taken from idea to a working demo with a team, under real hackathon pressure.",
+    img: "/experience/drones-for-africa-hackathon.jpg",
+  },
+  {
+    id: 5,
+    title: "Student Exchange - Turkey",
+    place: "Turkey",
+    badge: "6 months",
+    des: "Six months studying abroad: project writing and management, software design patterns, object oriented programming and the maths of machine learning - while learning to work across a new campus, culture and language.",
+    img: "/experience/turkey-student-exchange.jpg",
+  },
+  {
+    id: 6,
+    title: "DevSecOps Internship - Africa Code Academy",
+    place: "Africa Code Academy",
+    badge: "Internship",
+    des: "A DevSecOps internship where I put test driven development, CI/CD pipelines and clean code into daily practice - and learned how security fits into the way software is actually shipped.",
+    img: "/experience/africa-code-academy-internship.jpg",
+  },
+  {
+    id: 7,
+    title: "Ubuntu Connect & Coy Studio Enterprises",
+    place: "Ubuntu Connect - Coy Studio",
+    badge: "Dev & Security",
+    des: "Software development and penetration testing: building features for clients and then running security assessments on them, while learning to work inside a big team of marketers, designers and developers.",
+    img: "/experience/ubuntu-connect-coy-studio.jpg",
   },
 ];
 

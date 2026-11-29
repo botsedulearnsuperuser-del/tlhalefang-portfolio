@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 
 import { navItems } from "@/data";
 import Gallery from "@/components/Gallery";
+import Experience from "@/components/Experience";
 import Footer from "@/components/Footer";
 import CalFloatingButton from "@/components/CalFloatingButton";
 import { FloatingNav } from "@/components/ui/FloatingNavbar";
@@ -9,7 +10,7 @@ import { FloatingNav } from "@/components/ui/FloatingNavbar";
 export const metadata: Metadata = {
   title: "Gallery | Tlhalefang Ntshilane",
   description:
-    "Certificates and courses completed by Tlhalefang Ntshilane.",
+    "Certificates, hackathons, exchanges and internships from Tlhalefang Ntshilane's journey in software development and cyber security.",
 };
 
 const GalleryPage = () => {
@@ -24,6 +25,7 @@ const GalleryPage = () => {
       <div className="max-w-7xl w-full">
         <FloatingNav navItems={pageNavItems} />
         <Gallery />
+        <Experience />
         <Footer />
         <CalFloatingButton />
       </div>

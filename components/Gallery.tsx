@@ -7,8 +7,8 @@ const Gallery = () => {
         My <span className="text-emerald-400">gallery</span>
       </h1>
       <p className="text-white-200 text-center mt-5 md:text-lg text-sm max-w-2xl mx-auto">
-        A closer look at the courses and certifications I have completed. This
-        gallery keeps growing as I earn more.
+        Courses and certifications I have completed. This gallery keeps growing
+        as I earn more.
       </p>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-10 mt-16">
