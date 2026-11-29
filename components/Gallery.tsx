@@ -12,12 +12,23 @@ const Gallery = () => {
       </p>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-10 mt-16">
-        {certificates.map((item) => (
+        {certificates.map((item, index) => {
+          // A lone last card fills the row on desktop instead of leaving a gap.
+          const isWide =
+            certificates.length % 2 === 1 && index === certificates.length - 1;
+
+          return (
           <div
             key={item.id}
-            className="group relative flex flex-col rounded-3xl border border-white/[0.1] bg-black-200 overflow-hidden transition-colors duration-300 hover:border-emerald-400/50"
+            className={`group relative flex flex-col ${
+              isWide ? "md:col-span-2 md:flex-row" : ""
+            } rounded-3xl border border-white/[0.1] bg-black-200 overflow-hidden transition-colors duration-300 hover:border-emerald-400/50`}
           >
-            <div className="relative aspect-[4/3] w-full overflow-hidden bg-white">
+            <div
+              className={`relative aspect-[4/3] w-full overflow-hidden bg-white ${
+                isWide ? "md:w-1/2" : ""
+              }`}
+            >
               <img
                 src={item.img}
                 alt={`${item.title} certificate from ${item.issuer}`}
@@ -26,7 +37,11 @@ const Gallery = () => {
               <div className="absolute inset-0 bg-gradient-to-t from-black-100/60 via-transparent to-transparent" />
             </div>
 
-            <div className="flex flex-col p-6">
+            <div
+              className={`flex flex-col p-6 ${
+                isWide ? "md:w-1/2 md:justify-center md:p-10" : ""
+              }`}
+            >
               <h2 className="font-bold lg:text-2xl md:text-xl text-base">
                 {item.title}
               </h2>
@@ -48,7 +63,8 @@ const Gallery = () => {
               </div>
             </div>
           </div>
-        ))}
+          );
+        })}
       </div>
     </section>
   );
