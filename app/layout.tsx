@@ -6,10 +6,44 @@ import { ThemeProvider } from "./provider";
 
 const inter = Inter({ subsets: ["latin"] });
 
+const siteName = "Tlhalefang Ntshilane";
+const description =
+  "Cyber security and computer forensics analyst, and self taught full stack web developer.";
+
+// Absolute URLs are required for link previews (WhatsApp, Facebook, etc.).
+// VERCEL_PROJECT_PRODUCTION_URL is provided by Vercel at build time.
+const siteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL ??
+  (process.env.VERCEL_PROJECT_PRODUCTION_URL
+    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+    : "http://localhost:3000");
+
 export const metadata: Metadata = {
-  title: "Tlhalefang Ntshilane | Cyber Security & Forensics",
-  description:
-    "Cyber security and computer forensics analyst, and self taught full stack web developer.",
+  metadataBase: new URL(siteUrl),
+  title: `${siteName} | Cyber Security & Forensics`,
+  description,
+  openGraph: {
+    title: `${siteName} | Cyber Security & Forensics`,
+    description,
+    url: "/",
+    siteName,
+    locale: "en_US",
+    type: "website",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 794,
+        height: 719,
+        alt: siteName,
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `${siteName} | Cyber Security & Forensics`,
+    description,
+    images: ["/og-image.png"],
+  },
 };
 
 export default function RootLayout({
