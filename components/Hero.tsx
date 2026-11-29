@@ -80,9 +80,11 @@ const Hero = () => {
             <a
               href="/Tlhalefang_Ntshilane_CV.pdf"
               download
-              className="relative inline-flex items-center gap-2 rounded-lg p-2 text-sm font-medium text-white bg-slate-950 px-7 backdrop-blur-3xl hover:bg-emerald-700 md:hidden"
+              className="relative inline-flex h-12 w-full md:hidden overflow-hidden rounded-lg p-[1px] focus:outline-none"
             >
-              <svg
+              <span className="absolute inset-[-1000%] animate-[spin_2s_linear_infinite] bg-[conic-gradient(from_90deg_at_50%_50%,#E2CBFF_0%,#393BB2_50%,#E2CBFF_100%)]" />
+              <span className="inline-flex h-full w-full cursor-pointer items-center justify-center rounded-lg bg-slate-950 px-7 text-sm font-medium text-white backdrop-blur-3xl gap-2">
+                <svg
                 xmlns="http://www.w3.org/2000/svg"
                 width="1em"
                 height="1em"
@@ -111,8 +113,9 @@ const Hero = () => {
                     d="M13.19 2.27V4.7c0 1.9 0 2.84.58 3.42c.59.59 1.53.59 3.42.59h2.44m-6.39 6.98l1.97 5.58c.24.67.36 1 .57 1s.33-.33.56-1l1.98-5.58m-7.88.36a3.3 3.3 0 1 0 0 5.9"
                   />
                 </g>
-              </svg>
-              Download CV
+                </svg>
+                Download CV
+              </span>
             </a>
 
             <MagicButton
