@@ -53,14 +53,38 @@ const Gallery = () => {
                 {item.des}
               </p>
 
-              <div className="flex items-center justify-between gap-4 mt-6">
+              {item.skills && (
+                <ul className="flex flex-wrap gap-1.5 mt-4">
+                  {item.skills.map((skill: string) => (
+                    <li
+                      key={skill}
+                      className="rounded-full border border-white/10 bg-white/[0.04] px-2.5 py-1 text-[11px] leading-tight text-white-200"
+                    >
+                      {skill}
+                    </li>
+                  ))}
+                </ul>
+              )}
+
+              <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1 mt-6">
                 <p className="text-sm text-white-200">
                   {item.issuer} · {item.date}
                 </p>
-                <p className="text-sm text-emerald-400 text-right">
+                <p className="text-xs text-emerald-400 text-right break-all">
                   ID {item.credentialId}
                 </p>
               </div>
+
+              {item.verify && (
+                <a
+                  href={item.verify}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-3 inline-flex items-center gap-1 text-sm text-emerald-400 hover:underline"
+                >
+                  Verify credential ↗
+                </a>
+              )}
             </div>
           </div>
           );

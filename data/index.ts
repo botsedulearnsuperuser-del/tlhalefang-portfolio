@@ -138,6 +138,33 @@ export const certificates = [
     des: "The fundamentals of protecting a business: common threats, security controls and everyday safe practices.",
     img: "/certificates/cybersecurity-for-businesses.jpg",
   },
+  {
+    id: 4,
+    title: "Cyber Threat Management",
+    issuer: "Cisco Networking Academy",
+    date: "30 Nov 2026",
+    credentialId: "7c7b47d6-2923-4c3e-a4d5-49a20de35317",
+    des: "Threat intelligence in practice: profiling attackers, handling evidence, scoring vulnerabilities and managing risk from the first alert to recovery.",
+    img: "/certificates/cyber-threat-management.jpg",
+    verify: "https://www.credly.com/badges/9f4deb1f-75e8-428a-90e7-dbd0bf0bdde0",
+    skills: [
+      "Common Vulnerability Scoring System (CVSS)",
+      "Disaster Recovery",
+      "Evidence Handling And Attack Attribution",
+      "Governance",
+      "Incident Response",
+      "Network And Server Profiling",
+      "Penetration Testing",
+      "Risk Assessment",
+      "Risk Management",
+      "Secure Device Management",
+      "Security Assessments",
+      "Security Controls",
+      "The Cyber Kill Chain",
+      "The Diamond Model Of Intrusion Analysis",
+      "Threat Intelligence Services",
+    ],
+  },
 ];
 
 export const experience = [
