@@ -82,7 +82,7 @@ const Gallery = () => {
                   rel="noopener noreferrer"
                   className="mt-3 inline-flex items-center gap-1 text-sm text-emerald-400 hover:underline"
                 >
-                  Verify credential ↗
+                  Verify credential
                 </a>
               )}
             </div>
